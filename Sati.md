@@ -1,0 +1,1 @@
+2h - Planiranje arhitektura
