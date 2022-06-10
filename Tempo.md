@@ -1,5 +1,5 @@
 
-Sprint length: 7 days
-Sprint start: Petak
-Sprint planning, refinement: vikend
+Sprint length: 7 days<br>
+Sprint start: Petak<br>
+Sprint planning, refinement: vikend<br>
 
