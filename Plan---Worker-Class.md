@@ -5,4 +5,4 @@ Worker Class
 * Results - Svi proracunati rezultati i vrednosti
 * Report - Generisan report
 * States - Stanja i errori
-* Metode
+* Metode (DoCalculation - glavna metoda koja radi sve)
