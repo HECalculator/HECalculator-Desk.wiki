@@ -11,13 +11,4 @@ All entered values are in SI units.
 ### Others
 More about application design can be found [here](3.-Application-design "3. Application design").<br>
 Proposed GUI design can be found [here](3.2.-Preview "3.2. Preview").<br>
-***
-### Project organization
-* [Knowledge Transfer](https://github.com/HECalculator/HECalculator-Desk/wiki/Knowledge-Transfer)
-* [Project architecture](https://github.com/HECalculator/HECalculator-Desk/wiki/Project-architecture)
-  * [Architecture](https://github.com/HECalculator/HECalculator-Desk/wiki/Project-architecture)
-  * [Worker class should contain](https://github.com/HECalculator/HECalculator-Desk/wiki/Project-architecture#worker-class-should-contain)
-* [Tempo](https://github.com/HECalculator/HECalculator-Desk/wiki/Tempo)
-  * [Sprint tempo and activities](https://github.com/HECalculator/HECalculator-Desk/wiki/Tempo#sprint-tempo-and-activities)
-  * [Log time](https://github.com/HECalculator/HECalculator-Desk/wiki/Tempo#log-time)
----
+Project organization can be found [here](4.-Project-organization "4. Project organization").<br>
