@@ -10,6 +10,7 @@ All entered values are in SI units.
 ***
 ### Others
 More about application design can be found [here](3.-Application-design "3. Application design").<br>
+Proposed GUI design can be found [here](3.2.-Preview "3.2. Preview").<br>
 ***
 ### Project organization
 * [Knowledge Transfer](https://github.com/HECalculator/HECalculator-Desk/wiki/Knowledge-Transfer)
