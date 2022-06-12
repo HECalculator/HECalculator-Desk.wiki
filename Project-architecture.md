@@ -12,7 +12,7 @@ Worker Class<br>
 6. Helper class<br>
 <br>
 
-## Worker class should contain:
+## Worker class should contain
 
 Worker Class
 * Inputs - Svi inputi potrebni za calc
