@@ -8,4 +8,4 @@
   [3.1. Gather requirements](3.1.-Gather-requirements)<br>
   [3.2. Preview](3.2.-Preview)<br>
 [4. Project organization](4.-Project-organization)<br>
-  [4.1. Project architecture](4.1.-Project-architecture)<br>
+  [4.1. Project architecture](4.1.-Project-architecture)<br>
