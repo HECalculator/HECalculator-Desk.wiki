@@ -9,5 +9,6 @@
   [3.2. Preview](3.2.-Preview)<br>
 [4. Project organization](4.-Project-organization)<br>
   [4.1. Project architecture](4.1.-Project-architecture)<br>
-  [4.2. Product requirements](4.2.-Product-requirements)<br>
-  [4.3. Knowledge Transfer](4.3.-Knowledge-Transfer)<br>
+  [4.2. Product requirements](4.2.-Product-requirements)<br>
+  [4.3. Knowledge Transfer](4.3.-Knowledge-Transfer)<br>
+  [4.4. Tempo](4.4.-Tempo)<br>
